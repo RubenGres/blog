@@ -63,9 +63,9 @@ class SearchPosts {
       wrapperEl.innerHTML += `
         <div class="w-full sm:w-1/2 md:w-1/3 self-stretch p-2 mb-2">
           <a href="${url}">
-            <div class="rounded shadow-md h-full px-6 py-5">
-              <div class="font-semibold text-lg mb-2">${title}</div>
-              <p class="text-gray-700 mb-1" title="Published date">${date}</p>
+            <div class="rounded-lg bg-card border border-line h-full px-6 py-5 transition-all duration-300 hover:border-accent hover:-translate-y-1">
+              <div class="font-semibold text-lg mb-2 text-ink">${title}</div>
+              <p class="text-dim mb-1" title="Published date">${date}</p>
             </div>
           </a>
         </div>
