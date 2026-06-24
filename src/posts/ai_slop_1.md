@@ -10,21 +10,17 @@ tags:
 
 ![xlarge](/blog/assets/img/slop_sky.jpg)
 
-For the past three years I've been using some form of generative AI almost everyday, a lot of my work has been revolving around these models. From earth observation applications and lately to video games and art installations, I'm now in the position of creating with (and thinking about) AI in the creative space.
+For the past three years I've been using some form of generative AI almost everyday, a lot of my work has been revolving around this tech. From earth observation applications and lately to video games and art installations, I'm now in the position of creating with (and thinking about) AI in the creative space.
 
-Along the way I've met a lot of different people with different opinions. From the AI bro evangelist to the academic doomer, everyone has different views around what society will be like now that we commodified intelligence.
+Along the way I've met a lot of different people with different opinions. From the AI bro evangelist to the academic doomer, everyone has different views around what society will be like now that we commodified intelligence. But one subject is often overloked: **culture**.
 
-But with every new discussion I have there is one subject that I don't hear about as often: **culture**.
+## What is taste?
 
-## What even is bad taste?
+No one **wants** to make bad art, good and bad "taste" only exist within a cultural context, a time and a place. Taste doesn't live inside a single person, it belongs to a particular group of people: the things they care about, argue over, and look down on. It is also a way of belonging, a group marks who's inside and who isn't.
 
-Bad taste is an achievement. It means someone, somewhere, made a choice you disagree with. The airbrushed wizard on the side of a van is a decision. There is a person behind it, and that person wanted something, and you can feel the wanting even when you hate the result.
+Each person's taste is formed through their experiences, the culture they grew up in, and the people around them. Artists are also a product of their surroundings and their work reflect this reality.
 
-You can argue with bad taste. You can be converted by it. Half the things I love now I found ugly the first time, because someone with a point of view kept insisting until I saw what they saw.
-
-And that's the thing about taste: it doesn't really live inside a single person. It belongs to a particular room of people at a particular moment — the things they champion, argue over, and look down on. Move it a hundred years either way, or a few thousand miles sideways, and the verdict changes. Taste is also a way of belonging: when you say something is good or tacky, you're placing yourself among the people who'd agree. It's how a group marks who's inside and who isn't. Good taste is partly just knowing the password for the room you're standing in.
-
-A language model has never stood in any room. It has never insisted on anything in its life.
+INSPIRATION LIKE CLOUDS, DIFFERENT SHAPE, DIFFERENT SPEED, INSPIRED BY AND SHAPES ART
 
 ![xlarge](/blog/assets/img/slop_pointing.jpg)
 
@@ -90,7 +86,7 @@ You can already watch it happen. A whole generation of content — the AI brain 
 
 Because the model isn't the enemy. The mean is a tool, and an incredible one, as long as you remember it's the *starting* point and never the finish. The thing it cannot do — will never do, by construction — is have a point of view. It can't want something specific badly enough to be wrong about it in public.
 
-Rick Rubin has a line in *The Creative Act* that I keep coming back to: ideas are like clouds drifting past overhead, and the artist's whole job is to notice one and pull it down before it moves on to someone else. A model can't look up. It has no sky. All it has is the rain that already fell — every idea that already landed and pooled together on the internet — and it hands you the puddle, averaged. The clouds are still up there. Catching one is still entirely a human act.
+Come back to those clouds for a second. A model can't look up. It has no sky. All it has is the rain that already fell — every idea that already landed and pooled together on the internet — and it hands you the puddle, averaged. The clouds are still up there. Catching one is still entirely a human act.
 
 That part is still ours. It's the only part that was ever ours. The model will hand you everyone's taste for free; the work is having the nerve to throw most of it away and keep the one weird thing that's only yours. The tools made everyone a director overnight, with no film school — and it turns out the hard part was never *can you make it*. It's *do you know what you want*. Most people don't. That's the actual skill gap, and it's where this whole series is headed.
 
